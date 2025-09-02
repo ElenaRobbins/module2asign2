@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Support Functions Test</title>
+</head>
+<body>
+<script src="supportFunctions.js"></script>
+<script>
+  var text = "Hello hello world world world";
+  var result = ReplaceDouble(text, "hello");
+  alert(result); // Shows "Hello world world world" removing duplicate "hello"
+
+    var messyText = "My     name     is     Elena.";
+  var cleanedText = RemoveExtraSpaces(messyText);
+  alert(cleanedText); // Shows "My name is Elena."
+
+  alert(StartCap("hello  Pat. how are you? i am fine!")); // this will capitalize sentences
+
+  console.log(FindCount("apple apple banana apple", "apple")); // find count of how many times apple appears
+alert(FindCount("apple apple banana apple", "apple"));
+alert(FindReplace("I like cats. Cats are cute.", "cats", "dogs")); // replace cats with dogs
+</script>
+</body>
+</html>
